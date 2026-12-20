@@ -3,17 +3,20 @@ import ApplyLink from '@/components/ApplyLink';
 import Image from 'next/image';
 import Link from 'next/link';
 import CtaBand from '@/components/CtaBand';
+import GraduateVoices from '@/components/GraduateVoices';
 import HeroVisual from '@/components/HeroVisual';
 import ImgSlot from '@/components/ImgSlot';
 import Reveal from '@/components/Reveal';
 import ScholarshipTiers from '@/components/ScholarshipTiers';
+import VideoShowcase from '@/components/VideoShowcase';
+import { campusSpaces, graduateVideos } from '@/lib/data/campus';
 import { images } from '@/lib/data/images';
+import { intake } from '@/lib/data/intake';
 import {
   departments,
   guidanceCard,
   heroFacts,
   homeNewsTeaser,
-  testimonials,
 } from '@/lib/data/home';
 import { showNewsPage, tickerItems } from '@/lib/data/navigation';
 
@@ -31,7 +34,7 @@ export default function HomePage() {
             <div>
               <div className="hero-open-badge">
                 <span className="hero-open-dot" />
-                <span>Admissions Now Open · July 2026 Session</span>
+                <span>Admissions Now Open · {intake.session}</span>
               </div>
               <h1 className="hero-h">
                 Excellence
@@ -109,8 +112,8 @@ export default function HomePage() {
             <div className="about-imgs">
               <ImgSlot
                 label="Campus Photograph"
-                src={images.campusMain}
-                alt="NIMTA main campus in Asokoro, Abuja"
+                src={images.campus.exterior}
+                alt="NIMTA main campus building in Asokoro, Abuja"
               />
               <div className="about-cred">
                 <b>Est. 2010</b>
@@ -242,6 +245,77 @@ export default function HomePage() {
 
       <Reveal className="sec sec-alt">
         <div className="wrap">
+          <div className="sec-head-row">
+            <div>
+              <div className="kicker">The Campus Experience</div>
+              <h2 className="h-major">Real labs. A real studio. Real students.</h2>
+            </div>
+            <p className="lede" style={{ maxWidth: 380, fontSize: '0.92rem' }}>
+              Every photo below was taken on our campus in Asokoro, Abuja. This
+              is where you will learn.
+            </p>
+          </div>
+          <div className="cx-g">
+            <Link href="/campus-life#photos" className="cx-item cx-item--lg">
+              <Image
+                quality={90}
+                src={images.campus.studentsCohort}
+                alt="NIMTA fashion students in red uniforms with their facilitator"
+                fill
+                sizes="(max-width: 900px) 100vw, 600px"
+                className="img-slot-photo"
+              />
+              <span className="cx-cap">
+                <b>Our Students</b>
+                <span>Students &amp; facilitators</span>
+              </span>
+            </Link>
+            {campusSpaces.map((space, index) => (
+              <Link
+                key={space.title}
+                href={`/campus-life#space-${index + 1}`}
+                className="cx-item"
+              >
+                <Image
+                  quality={90}
+                  src={space.images[0]}
+                  alt={space.alts[0]}
+                  fill
+                  sizes="(max-width: 900px) 50vw, 300px"
+                  className="img-slot-photo"
+                />
+                <span className="cx-cap">
+                  <b>{space.title}</b>
+                  <span>{space.kicker}</span>
+                </span>
+              </Link>
+            ))}
+          </div>
+          <div style={{ marginTop: 40, textAlign: 'center' }}>
+            <Link href="/campus-life" className="btn btn-ink">
+              Explore Campus Life
+            </Link>
+          </div>
+        </div>
+      </Reveal>
+
+      <section className="sec sec-ink">
+        <div className="wrap">
+          <div className="sec-head-row">
+            <div>
+              <div className="kicker">Campus in Motion</div>
+              <h2 className="h-major">Take the tour without leaving home.</h2>
+            </div>
+            <Link href="/campus-life#videos" className="btn btn-ghost-w">
+              All Campus Videos
+            </Link>
+          </div>
+          <VideoShowcase limit={5} />
+        </div>
+      </section>
+
+      <Reveal className="sec sec-alt">
+        <div className="wrap">
           <div className="sec-head">
             <div className="kicker">Our Give-Back</div>
             <h2 className="h-major">
@@ -269,31 +343,12 @@ export default function HomePage() {
           <div className="sec-head">
             <div className="kicker">Graduate Voices</div>
             <h2 className="h-major">
-              Do not take our word for it. Take theirs.
+              {graduateVideos.length > 0
+                ? 'Hear it from our graduates.'
+                : 'Do not take our word for it. Take theirs.'}
             </h2>
           </div>
-          <div className="voices-g">
-            {testimonials.map((voice) => (
-              <div key={voice.name} className="voice">
-                <p className="voice-x">{voice.quote}</p>
-                <div className="voice-a">
-                  <div className="voice-av">
-                    <Image
-                      src={voice.photo}
-                      alt={voice.photoAlt}
-                      width={44}
-                      height={44}
-                      className="voice-av-photo"
-                    />
-                  </div>
-                  <div>
-                    <div className="voice-n">{voice.name}</div>
-                    <div className="voice-r">{voice.role}</div>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
+          <GraduateVoices />
         </div>
       </Reveal>
 

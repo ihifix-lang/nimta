@@ -14,8 +14,8 @@ export const aboutProgrammeHighlights: AboutProgrammeHighlight[] = [
   {
     name: 'Software Development (Full Stack Web)',
     department: 'Department of Technology',
-    image: images.galleryAppDemo,
-    imageAlt: 'NIMTA software development students presenting a deployed web application',
+    image: images.campus.lab3,
+    imageAlt: 'NIMTA computer laboratory where software development is taught',
     since: 'Training developers since 2012',
     description:
       'From the earliest cohorts in 2010, NIMTA has put laptops in front of young Nigerians and asked them to build something real. Sixteen years on, our software development track has produced graduates who deploy working applications before they collect their certificates. You train in a live lab, present to facilitators who write code for a living, and leave with a GitHub profile that proves you can deliver.',
@@ -24,8 +24,8 @@ export const aboutProgrammeHighlights: AboutProgrammeHighlight[] = [
   {
     name: 'Fashion Design & Garment Construction',
     department: 'Department of Fashion & Textiles',
-    image: images.galleryFashionCollection,
-    imageAlt: 'NIMTA fashion design graduate presenting a capsule collection',
+    image: images.campus.studentsFacilitator,
+    imageAlt: 'NIMTA fashion students with the tote bags they made, alongside their facilitator',
     since: 'Collections on the runway since 2011',
     description:
       'The fashion studio at NIMTA has been cutting, stitching and finishing garments for sixteen years. Participants work on real bodies, draft patterns from scratch, and present capsule collections to an audience before graduation day. Many of our earliest alumni still run labels today, and several return to mentor the cohorts that follow them.',
@@ -34,8 +34,8 @@ export const aboutProgrammeHighlights: AboutProgrammeHighlight[] = [
   {
     name: 'Professional Culinary Arts',
     department: 'Department of Culinary Arts',
-    image: images.galleryWeddingCake,
-    imageAlt: 'NIMTA culinary arts students finishing a tiered celebration cake',
+    image: images.campus.bakery,
+    imageAlt: 'NAOWA Delight Bakery on the NIMTA campus',
     since: 'Kitchens running since 2010',
     description:
       'Our training kitchens have been active since the institute opened. Participants cook Nigerian and continental dishes from week one, work service during open days and catering jobs, and finish with the confidence to feed paying customers. Over sixteen years, NIMTA culinary graduates have gone on to run canteens, bakeries and event catering businesses across Abuja and beyond.',
@@ -54,8 +54,8 @@ export const aboutProgrammeHighlights: AboutProgrammeHighlight[] = [
   {
     name: 'Digital Marketing & Social Media Management',
     department: 'Department of Technology',
-    image: images.galleryOpenDay,
-    imageAlt: 'NIMTA open day with prospective students and programme facilitators',
+    image: images.campus.lab4,
+    imageAlt: 'NIMTA technology lab used for digital marketing training',
     since: 'Campaigns live since 2014',
     description:
       'As social media reshaped how Nigerian businesses reach customers, NIMTA added digital marketing to its technology department and kept it practical. Participants run real campaigns for real businesses during training, measure results, and learn to charge for the work. Sixteen years of institute history means sixteen years of adapting our programmes to what the market actually pays for.',

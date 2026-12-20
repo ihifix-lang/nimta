@@ -1,6 +1,7 @@
 import type { ProgrammeCategory } from './programmes';
 import type { NewsImageType } from './news';
-import { departmentImageMap, images, newsImageMap } from './images';
+import { departmentImageMap, newsImageMap } from './images';
+import { intake } from './intake';
 
 export type DepartmentCard = {
   departmentNum: string;
@@ -26,8 +27,6 @@ export type Testimonial = {
   quote: string;
   name: string;
   role: string;
-  photo: string;
-  photoAlt: string;
 };
 
 export type HomeNewsTeaser = {
@@ -73,7 +72,7 @@ export const departments: DepartmentCard[] = [
     programmeCount: '3 Programmes',
     href: '/programmes#culinary',
     category: 'culinary',
-    imageLabel: 'Training Kitchen',
+    imageLabel: 'NAOWA Delight Bakery',
     svgPathHint: 'M10 20c0-8 5-14 14-14s14 6 14 14c0 6-3 10-8 12v6H18v-6c-5-2-8-6-8-12z',
     image: departmentImageMap[2],
   },
@@ -97,7 +96,7 @@ export const departments: DepartmentCard[] = [
     programmeCount: 'Built Into Every Programme',
     href: '/programmes#enterprise',
     category: 'enterprise',
-    imageLabel: 'Enterprise Hub',
+    imageLabel: 'Training Room',
     svgPathHint: 'M6 40L20 26l8 8L42 20',
     image: departmentImageMap[4],
   },
@@ -118,24 +117,18 @@ export const testimonials: Testimonial[] = [
       'I almost did not apply because I thought a place like this was not for someone like me. I only had my WAEC result. Two months into Digital Marketing, I was running a real campaign for a real business. Today I have three clients who pay me every month. NIMTA did not just teach me a skill. It taught me to stop underrating myself.',
     name: 'Amina O.',
     role: 'Digital Marketing Graduate · Abuja',
-    photo: images.graduatePortraits.amina,
-    photoAlt: 'Amina O., NIMTA digital marketing graduate',
   },
   {
     quote:
       'The scholarship got me through the door, but I will be honest, it is the training that changed my life. My facilitator pushed me harder than anyone ever has. When my capsule collection sold out before graduation, I finally understood why. Now I run my own label and I hold my two apprentices to the same standard she held me to.',
     name: 'Fatima B.',
     role: 'Fashion Design Graduate · Kaduna',
-    photo: images.graduatePortraits.fatima,
-    photoAlt: 'Fatima B., NIMTA fashion design graduate',
   },
   {
     quote:
       'What surprised me most was how honest everyone was. My instructor is a working developer, and he told me the truth about the industry from week one, then trained me to meet it. My final project got me a job offer before I even collected my certificate. People ask if I got lucky. No. I got trained.',
     name: 'Emmanuel K.',
     role: 'Software Development Graduate · Lagos',
-    photo: images.graduatePortraits.emmanuel,
-    photoAlt: 'Emmanuel K., NIMTA software development graduate',
   },
 ];
 
@@ -143,7 +136,7 @@ export const homeNewsTeaser: HomeNewsTeaser[] = [
   {
     category: 'Announcement',
     date: 'Placeholder Date',
-    title: 'Admissions are open for the July intake. Here is what to have ready.',
+    title: `Admissions are open for the ${intake.intakeName}. Here is what to have ready.`,
     excerpt:
       'Key dates, the documents you will need, and how to secure your place early.',
     imageType: 'News Image',

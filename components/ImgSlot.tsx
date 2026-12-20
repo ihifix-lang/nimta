@@ -30,6 +30,7 @@ export default function ImgSlot({
         style={style}
       >
         <Image
+          quality={90}
           src={src}
           alt={alt ?? label}
           fill

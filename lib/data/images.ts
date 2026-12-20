@@ -1,31 +1,48 @@
-/** Central registry of AI-generated site imagery under /public/images */
+/**
+ * Central registry of site imagery under /public/images.
+ *
+ * `campus.*` are real photographs of the NIMTA campus (from "NIMTA IMGS").
+ * Prefer these everywhere. The remaining AI-generated images are only kept
+ * where no real photograph exists yet (beauty studio, unpublished team/news
+ * pages); replace them as real photos become available.
+ */
+const campus = {
+  exterior: '/images/campus/campus-exterior.jpg',
+  exteriorWide: '/images/campus/campus-exterior-wide.jpg',
+  courtyard: '/images/campus/campus-courtyard.jpg',
+  bakery: '/images/campus/campus-bakery.jpg',
+  walkway: '/images/campus/campus-walkway.jpg',
+  corridor: '/images/campus/campus-corridor.jpg',
+  stitchesEntrance: '/images/campus/stitches-design-entrance.jpg',
+  lab3: '/images/campus/lab-computer-3.jpg',
+  lab4: '/images/campus/lab-computer-4.jpg',
+  lab5: '/images/campus/lab-computer-5.jpg',
+  fashion1: '/images/campus/fashion-studio-1.jpg',
+  fashion2: '/images/campus/fashion-studio-2.jpg',
+  fashion3: '/images/campus/fashion-studio-3.jpg',
+  fashion4: '/images/campus/fashion-studio-4.jpg',
+  studentsCohort: '/images/campus/students-cohort.jpg',
+  studentsFacilitator: '/images/campus/students-facilitator.jpg',
+} as const;
+
 export const images = {
-  heroStudents: '/images/hero-students.jpg',
-  campusMain: '/images/campus-main.jpg',
-  campusReception: '/images/campus-reception.jpg',
+  campus,
   presidentPortrait: '/images/president-portrait.png',
   presidentSignature: '/images/president-signature.jpg',
   logo: '/images/logo-nimta.jpeg',
   navLogo: '/images/logs.png',
   footerLogo: '/images/sede.png',
   naowaCrest: '/images/NAOWA%20BLACK.png',
-  certificatePresentation: '/images/certificate-presentation.jpg',
-  deptTechnology: '/images/dept-technology.jpg',
-  deptFashion: '/images/dept-fashion.jpg',
-  deptCulinary: '/images/dept-culinary.jpg',
+  /** AI-generated: no real beauty studio photo yet */
   deptBeauty: '/images/dept-beauty.jpg',
-  deptEnterprise: '/images/dept-enterprise.jpg',
+  /** AI-generated: used only on the unpublished News page */
   newsAnnouncement: '/images/news-announcement-v2.jpg',
   newsGraduation: '/images/news-graduation.jpg',
   newsStory: '/images/news-story.jpg',
   newsBlog: '/images/news-blog.jpg',
   newsEvent: '/images/news-event.jpg',
   newsPress: '/images/news-press.jpg',
-  galleryFashionCollection: '/images/gallery-fashion-collection.jpg',
-  galleryWeddingCake: '/images/gallery-wedding-cake.jpg',
-  galleryAppDemo: '/images/gallery-app-demo.jpg',
-  galleryGraduationCeremony: '/images/gallery-graduation-ceremony.jpg',
-  galleryOpenDay: '/images/gallery-open-day.jpg',
+  /** AI-generated: used only on the unpublished Our People page */
   teamLeadership: [
     '/images/team-leadership-1.jpg',
     '/images/team-leadership-2.jpg',
@@ -42,11 +59,6 @@ export const images = {
     '/images/team-facilitator-5.jpg',
     '/images/team-facilitator-6.jpg',
   ],
-  graduatePortraits: {
-    amina: '/images/team-facilitator-2.jpg',
-    fatima: '/images/team-facilitator-1.jpg',
-    emmanuel: '/images/team-facilitator-3.jpg',
-  },
 } as const;
 
 export const newsImageMap = {
@@ -58,25 +70,10 @@ export const newsImageMap = {
   'Press Image': images.newsPress,
 } as const;
 
-export const galleryImageMap = [
-  images.campusMain,
-  images.campusReception,
-  images.deptTechnology,
-  images.deptFashion,
-  images.deptCulinary,
-  images.deptBeauty,
-  images.galleryFashionCollection,
-  images.galleryWeddingCake,
-  images.galleryAppDemo,
-  images.galleryGraduationCeremony,
-  images.certificatePresentation,
-  images.galleryOpenDay,
-] as const;
-
 export const departmentImageMap = [
-  images.deptTechnology,
-  images.deptFashion,
-  images.deptCulinary,
+  campus.lab3,
+  campus.fashion1,
+  campus.bakery,
   images.deptBeauty,
-  images.deptEnterprise,
+  campus.lab4,
 ] as const;
