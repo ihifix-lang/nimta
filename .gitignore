@@ -34,3 +34,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# raw source video (279 MB, over GitHub's 100 MB limit); the site uses public/videos/nimta-rector.mp4
+/NIMTA  IMGS/NIMTA Rector - Doc Cut v2 (3 min).mp4
