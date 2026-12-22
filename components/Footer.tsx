@@ -2,6 +2,7 @@ import ApplyLink from '@/components/ApplyLink';
 import { isApplyHref } from '@/lib/is-apply-href';
 import Link from 'next/link';
 import Brand from '@/components/Brand';
+import SocialLinks from '@/components/SocialLinks';
 import { images } from '@/lib/data/images';
 import {
   footerBottom,
@@ -49,6 +50,12 @@ export default function Footer() {
                 </svg>
                 {footerContact.address}
               </a>
+            </div>
+            <div className="foot-social">
+              <div className="foot-social-t">
+                Follow us <span>@nimta.ng</span>
+              </div>
+              <SocialLinks />
             </div>
           </div>
           {footerColumns.map((column) => (

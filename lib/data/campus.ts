@@ -29,6 +29,78 @@ export const campusPhotos: CampusPhoto[] = [
     alt: 'Front of the NAOWA Institute of Management and Technology main building in Abuja',
   },
   {
+    src: campus.labStudents1,
+    title: 'Students at Work',
+    category: 'labs',
+    alt: 'NIMTA students working at desktop computers in the technology lab',
+  },
+  {
+    src: campus.fashionSewing1,
+    title: 'Sewing Practical',
+    category: 'fashion',
+    alt: 'Fashion students in green uniforms sewing on treadle machines',
+  },
+  {
+    src: campus.studentsGroup,
+    title: 'The Full Cohort',
+    category: 'students',
+    alt: 'A large group of NIMTA students in red uniforms with their facilitators in the courtyard',
+  },
+  {
+    src: campus.techClassTeaching,
+    title: 'Lesson in Progress',
+    category: 'labs',
+    alt: 'A facilitator teaching a technology class of students working on laptops',
+  },
+  {
+    src: campus.fashionSewing2,
+    title: 'At the Machines',
+    category: 'fashion',
+    alt: 'Fashion students working on garments at their sewing machines',
+  },
+  {
+    src: campus.tiedyePractical,
+    title: 'Tie-Dye Practical',
+    category: 'fashion',
+    alt: 'Fashion students tying and dyeing fabric with their facilitator',
+  },
+  {
+    src: campus.courtyard,
+    title: 'The Courtyard',
+    category: 'grounds',
+    alt: 'Paved inner courtyard surrounded by covered walkways and classrooms',
+  },
+  {
+    src: campus.labStudents2,
+    title: 'Hands-on in the Lab',
+    category: 'labs',
+    alt: 'Students at computer workstations during a lab session',
+  },
+  {
+    src: campus.fashionTiedye,
+    title: 'Student Tie-Dye Work',
+    category: 'fashion',
+    alt: 'Tie-dye fabrics made by NIMTA fashion students on a display rail',
+  },
+  {
+    src: campus.techClassLaptops,
+    title: 'Laptop Class',
+    category: 'labs',
+    alt: 'Students with laptops during a class in a NIMTA training room',
+  },
+  {
+    src: campus.fashionClass,
+    title: 'Design Class',
+    category: 'fashion',
+    alt: 'Fashion students working together at a table in the design studio',
+  },
+  {
+    src: campus.studentsFacilitator,
+    title: 'Fashion Students',
+    category: 'students',
+    alt: 'Fashion students with measuring tapes and the tote bags they made, standing with their facilitator',
+  },
+  {
     src: campus.lab3,
     title: 'Computer Laboratory',
     category: 'labs',
@@ -41,12 +113,6 @@ export const campusPhotos: CampusPhoto[] = [
     alt: 'Fashion studio with sewing machines and a large cutting table',
   },
   {
-    src: campus.courtyard,
-    title: 'The Courtyard',
-    category: 'grounds',
-    alt: 'Paved inner courtyard surrounded by covered walkways and classrooms',
-  },
-  {
     src: campus.lab5,
     title: 'Technology Lab',
     category: 'labs',
@@ -57,12 +123,6 @@ export const campusPhotos: CampusPhoto[] = [
     title: 'Sewing Stations',
     category: 'fashion',
     alt: 'Industrial sewing machines lined up in the NIMTA fashion studio',
-  },
-  {
-    src: campus.studentsFacilitator,
-    title: 'Fashion Students',
-    category: 'students',
-    alt: 'Fashion students with measuring tapes and the tote bags they made, standing with their facilitator',
   },
   {
     src: campus.bakery,
@@ -136,11 +196,11 @@ export const campusSpaces: CampusSpace[] = [
       'Air-conditioned rooms with reference shelving',
       'Home of software, design, data and digital marketing training',
     ],
-    images: [campus.lab3, campus.lab4, campus.lab5],
+    images: [campus.labStudents1, campus.techClassTeaching, campus.lab3],
     alts: [
+      'NIMTA students working at desktop computers in the technology lab',
+      'A facilitator teaching a technology class of students on laptops',
       'NIMTA computer laboratory with desktop workstations',
-      'Computer workstations along a lab counter',
-      'Spacious technology lab with rows of workstations',
     ],
   },
   {
@@ -153,11 +213,11 @@ export const campusSpaces: CampusSpace[] = [
       'Large pattern-drafting and cutting tables',
       'A separate training room for hand-operated machines',
     ],
-    images: [campus.fashion1, campus.fashion2, campus.fashion4],
+    images: [campus.fashionSewing1, campus.fashionSewing2, campus.fashion1],
     alts: [
+      'Fashion students in green uniforms sewing on treadle machines',
+      'Fashion students working on garments at their sewing machines',
       'NAOWA Stitches and Design fashion studio',
-      'Row of sewing machines in the fashion studio',
-      'Fabric on the cutting table in the fashion studio',
     ],
   },
   {
@@ -199,6 +259,33 @@ export type CampusVideo = {
  */
 export const campusVideos: CampusVideo[] = [
   {
+    id: 'students-computers',
+    title: 'Students at work on computers',
+    description: 'A lab session in progress: participants working through their exercises at the workstations.',
+    category: 'Computer Labs',
+    src: '/videos/students-computers.mp4',
+    poster: '/videos/posters/students-computers.jpg',
+    duration: '0:56',
+  },
+  {
+    id: 'fashion-sewing',
+    title: 'Fashion students sewing',
+    description: 'A sewing practical: fashion students at their machines, working on garments.',
+    category: 'Fashion Studio',
+    src: '/videos/fashion-sewing.mp4',
+    poster: '/videos/posters/fashion-sewing.jpg',
+    duration: '0:59',
+  },
+  {
+    id: 'tiedye-practical',
+    title: 'Tie-dye practical',
+    description: 'Fashion students tying and dyeing fabric with their facilitator, from folding the cloth to the dye bath.',
+    category: 'Fashion & Textiles',
+    src: '/videos/tiedye-practical.mp4',
+    poster: '/videos/posters/tiedye-practical.jpg',
+    duration: '1:23',
+  },
+  {
     id: 'students-cohort',
     title: 'Meet a NIMTA cohort',
     description: 'Students and facilitators together in the campus courtyard.',
@@ -228,28 +315,16 @@ export const campusVideos: CampusVideo[] = [
 
   /* Planned footage: add `src` and `poster` once recorded. */
   {
-    id: 'teacher-teaching',
-    title: 'A facilitator teaching a class',
-    description: 'A live lesson, led by a working professional.',
-    category: 'In Class',
-  },
-  {
-    id: 'students-computers',
-    title: 'Students at work on computers',
-    description: 'Participants building projects in the computer lab.',
-    category: 'Computer Labs',
-  },
-  {
-    id: 'fashion-sewing',
-    title: 'Fashion students sewing',
-    description: 'Garment construction in the Stitches & Design studio.',
-    category: 'Fashion Studio',
-  },
-  {
     id: 'culinary-preparing',
     title: 'Culinary students preparing food',
     description: 'Practical cooking in the training kitchen.',
     category: 'Culinary Arts',
+  },
+  {
+    id: 'teacher-teaching',
+    title: 'A facilitator teaching a class',
+    description: 'A live lesson, led by a working professional.',
+    category: 'In Class',
   },
   {
     id: 'student-presentation',

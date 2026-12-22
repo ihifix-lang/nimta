@@ -58,40 +58,40 @@ export default function HomePage() {
                   Explore Courses
                 </Link>
               </div>
-              <div className="hero-facts">
-                {heroFacts.map((fact) => {
-                  const content = (
-                    <>
-                      <div className="hero-fact-n">{fact.value}</div>
-                      <div className="hero-fact-l">{fact.label}</div>
-                    </>
-                  );
-
-                  if (fact.href) {
-                    return (
-                      <Link
-                        key={fact.label}
-                        href={fact.href}
-                        className={`hero-fact${fact.trust ? ' hero-fact--trust' : ''}`}
-                        title="National Board for Technical Education accreditation"
-                      >
-                        {content}
-                      </Link>
-                    );
-                  }
-
-                  return (
-                    <div
-                      key={fact.label}
-                      className={`hero-fact${fact.trust ? ' hero-fact--trust' : ''}`}
-                    >
-                      {content}
-                    </div>
-                  );
-                })}
-              </div>
             </div>
             <HeroVisual />
+            <div className="hero-facts">
+              {heroFacts.map((fact) => {
+                const content = (
+                  <>
+                    <div className="hero-fact-n">{fact.value}</div>
+                    <div className="hero-fact-l">{fact.label}</div>
+                  </>
+                );
+
+                if (fact.href) {
+                  return (
+                    <Link
+                      key={fact.label}
+                      href={fact.href}
+                      className={`hero-fact${fact.trust ? ' hero-fact--trust' : ''}`}
+                      title="National Board for Technical Education accreditation"
+                    >
+                      {content}
+                    </Link>
+                  );
+                }
+
+                return (
+                  <div
+                    key={fact.label}
+                    className={`hero-fact${fact.trust ? ' hero-fact--trust' : ''}`}
+                  >
+                    {content}
+                  </div>
+                );
+              })}
+            </div>
           </div>
         </div>
       </header>
