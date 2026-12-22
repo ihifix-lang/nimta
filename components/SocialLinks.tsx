@@ -1,0 +1,55 @@
+import { socialLinks, type SocialPlatform } from '@/lib/data/social';
+
+function SocialIcon({ platform }: { platform: SocialPlatform }) {
+  switch (platform) {
+    case 'instagram':
+      return (
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="5" />
+          <circle cx="12" cy="12" r="4" />
+          <circle cx="17.5" cy="6.5" r="0.6" />
+        </svg>
+      );
+    case 'facebook':
+      return (
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+        </svg>
+      );
+    case 'tiktok':
+      return (
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M14 3v11.5a3.5 3.5 0 11-3.5-3.5" />
+          <path d="M14 3c.4 2.8 2.4 4.8 5 5" />
+        </svg>
+      );
+    case 'linkedin':
+      return (
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6z" />
+          <rect x="2" y="9" width="4" height="12" />
+          <circle cx="4" cy="4" r="2" />
+        </svg>
+      );
+  }
+}
+
+export default function SocialLinks({ className = 'social-list' }: { className?: string }) {
+  return (
+    <ul className={className}>
+      {socialLinks.map((link) => (
+        <li key={link.platform}>
+          <a
+            href={link.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`NIMTA on ${link.label} (${link.handle})`}
+          >
+            <SocialIcon platform={link.platform} />
+            <span>{link.label}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  );
+}

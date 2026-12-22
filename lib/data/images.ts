@@ -11,6 +11,7 @@ const campus = {
   exteriorWide: '/images/campus/campus-exterior-wide.jpg',
   courtyard: '/images/campus/campus-courtyard.jpg',
   bakery: '/images/campus/campus-bakery.jpg',
+  culinaryBakery: '/images/campus/culinary-bakery.jpg',
   walkway: '/images/campus/campus-walkway.jpg',
   corridor: '/images/campus/campus-corridor.jpg',
   stitchesEntrance: '/images/campus/stitches-design-entrance.jpg',
@@ -23,6 +24,16 @@ const campus = {
   fashion4: '/images/campus/fashion-studio-4.jpg',
   studentsCohort: '/images/campus/students-cohort.jpg',
   studentsFacilitator: '/images/campus/students-facilitator.jpg',
+  studentsGroup: '/images/campus/students-group.jpg',
+  labStudents1: '/images/campus/lab-students-1.jpg',
+  labStudents2: '/images/campus/lab-students-2.jpg',
+  techClassTeaching: '/images/campus/tech-class-teaching.jpg',
+  techClassLaptops: '/images/campus/tech-class-laptops.jpg',
+  fashionSewing1: '/images/campus/fashion-sewing-1.jpg',
+  fashionSewing2: '/images/campus/fashion-sewing-2.jpg',
+  fashionTiedye: '/images/campus/fashion-tiedye.jpg',
+  fashionClass: '/images/campus/fashion-class.jpg',
+  tiedyePractical: '/images/campus/fashion-tiedye-practical.jpg',
 } as const;
 
 export const images = {
@@ -71,9 +82,9 @@ export const newsImageMap = {
 } as const;
 
 export const departmentImageMap = [
-  campus.lab3,
-  campus.fashion1,
-  campus.bakery,
+  campus.labStudents1,
+  campus.fashionSewing1,
+  campus.culinaryBakery,
   images.deptBeauty,
-  campus.lab4,
+  campus.techClassTeaching,
 ] as const;
