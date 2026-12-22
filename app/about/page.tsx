@@ -50,8 +50,8 @@ export default function AboutPage() {
             <div className="about-imgs">
               <ImgSlot
                 label="Campus Photograph"
-                src={images.campusMain}
-                alt="NIMTA campus building"
+                src={images.campus.exterior}
+                alt="NIMTA main campus building in Asokoro, Abuja"
               />
               <div className="about-cred">
                 <b>Est. 2010</b>
@@ -206,9 +206,9 @@ export default function AboutPage() {
             </div>
             <div className="about-imgs">
               <ImgSlot
-                label="Certificate Presentation Photo"
-                src={images.certificatePresentation}
-                alt="NIMTA certificate presentation ceremony"
+                label="NIMTA Campus"
+                src={images.campus.exteriorWide}
+                alt="NAOWA Institute of Management and Technology campus frontage, Abuja"
                 style={{ aspectRatio: '4/3' }}
               />
             </div>
@@ -221,8 +221,8 @@ export default function AboutPage() {
         description="Seventeen programmes across five departments. Every curriculum downloadable."
         primaryHref="/programmes"
         primaryLabel="View All Programmes"
-        imageSrc={images.deptTechnology}
-        imageAlt="NIMTA technology training session"
+        imageSrc={images.campus.lab3}
+        imageAlt="NIMTA technology lab"
       />
     </>
   );

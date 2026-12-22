@@ -22,8 +22,8 @@ export default function CtaBand({
   primaryLabel = 'Apply Now',
   secondaryHref,
   secondaryLabel,
-  imageSrc = images.heroStudents,
-  imageAlt = 'NIMTA students training on campus',
+  imageSrc = images.campus.studentsCohort,
+  imageAlt = 'NIMTA students and facilitators on campus',
 }: CtaBandProps) {
   const PrimaryLink = isApplyHref(primaryHref) ? ApplyLink : Link;
 
@@ -32,6 +32,7 @@ export default function CtaBand({
       <div className="wrap">
         <div className="cta-card">
           <Image
+            quality={90}
             src={imageSrc}
             alt={imageAlt}
             fill

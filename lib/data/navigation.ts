@@ -1,3 +1,5 @@
+import { intake } from './intake';
+
 /** Toggle when Our People, Gallery, and News are ready to publish */
 export const showTeamPage = false;
 export const showGalleryPage = false;
@@ -42,20 +44,17 @@ export type AnnounceBar = {
 
 export const announceBar: AnnounceBar = {
   headline: 'Admissions Now Open',
-  detail: 'July 2026 Cohort · Scholarships available for children of serving personnel',
+  detail: `${intake.cohort} · Scholarships available for children of serving personnel`,
   ctaLabel: 'Begin your application',
   ctaHref: '/apply/standard',
 };
 
 const allNavLinks: NavLink[] = [
   { label: 'Home', href: '/' },
-  { label: 'About the Institute', href: '/about' },
-  { label: "President's Message", href: '/president' },
+  { label: 'About', href: '/about' },
   { label: 'Programmes', href: '/programmes' },
   { label: 'Admissions', href: '/admissions' },
-  { label: 'Our People', href: '/team' },
-  { label: 'Gallery', href: '/gallery' },
-  { label: 'News', href: '/news' },
+  { label: 'Campus Life', href: '/campus-life' },
   { label: 'Apply Now', href: '/apply/standard', variant: 'apply' },
 ];
 
@@ -113,6 +112,7 @@ export const footerColumns: FooterColumn[] = [
     links: [
       { label: 'About NIMTA', href: '/about' },
       { label: "President's Message", href: '/president' },
+      { label: 'Campus Life', href: '/campus-life' },
       { label: 'Our People', href: '/team' },
       { label: 'Gallery', href: '/gallery' },
       { label: 'News & Stories', href: '/news' },
@@ -140,7 +140,7 @@ export const footerContact = {
 };
 
 export const footerBottom = {
-  copyright: '© 2025 NIMTA. NAOWA Institute of Management and Technology. All rights reserved.',
+  copyright: `© ${new Date().getFullYear()} NIMTA. NAOWA Institute of Management and Technology. All rights reserved.`,
   links: [
     { label: 'Terms & Policy', href: '/policy' },
     { label: 'Privacy Notice', href: '/policy#pp10' },

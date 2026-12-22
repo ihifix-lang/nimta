@@ -28,6 +28,7 @@ export default function HeroVisual() {
               aria-hidden={slideIndex !== index}
             >
               <Image
+                quality={90}
                 src={slide.src}
                 alt={slide.alt}
                 fill
